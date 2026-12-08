@@ -1,1 +1,5 @@
-# init
+Dataset,Method,Train Ratio,PCA Dim,K Neighbors,Spatial Weight,Train Samples,Test Samples,OA,AA,Kappa
+Indian Pines,DPGN,0.6,30,10,3.0,6149,4100,0.740244,0.737918,0.707314
+Indian Pines,DPGN final visualization,0.6,30,10,3.0,6149,4100,0.850488,0.872106,0.831136
+Salinas-A,DPGN,0.3,30,10,3.0,1604,3744,0.992254,0.990553,0.990298
+Salinas-A,DPGN final visualization,0.3,30,10,3.0,1604,3744,0.998665,0.998454,0.998328
